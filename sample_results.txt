@@ -1,0 +1,13 @@
+Movie Recommendation Results
+User profile: {'genres': ['Action', 'Adventure', 'Drama'], 'year': 2020, 'seen': ['The Dark Knight']}
+Movies processed: 8
+Execution time: 0.0530 ms
+
+ 1. Avengers: Endgame              Year: 2019  Rating: 8.4   Score: 0.949  Genres: Action, Adventure, Drama
+ 2. Top Gun: Maverick              Year: 2022  Rating: 8.2   Score: 0.7879  Genres: Action, Drama
+ 3. Interstellar                   Year: 2014  Rating: 8.7   Score: 0.718  Genres: Adventure, Drama, Sci-Fi
+ 4. John Wick: Chapter 4           Year: 2023  Rating: 7.7   Score: 0.5548  Genres: Action, Crime, Thriller
+ 5. The Notebook                   Year: 2004  Rating: 7.8   Score: 0.5453  Genres: Drama, Romance
+ 6. Finding Nemo                   Year: 2003  Rating: 8.2   Score: 0.535  Genres: Animation, Adventure, Comedy
+ 7. Toy Story                      Year: 1995  Rating: 8.3   Score: 0.514  Genres: Animation, Adventure, Comedy
+ 8. The Dark Knight                Year: 2008  Rating: 9.0   Score: -0.291  Genres: Action, Crime, Drama
